@@ -2,7 +2,7 @@
 
 I analysed 10,324 shipment lines of health products sent to 43 countries. **1 in 9 lines arrived late, and 78% of the late lines came through the warehouse route.**
 
-![Dashboard](05_dashboard_screenshots/dashboard_demo.gif)
+![Dashboard](05_dashboard_screenshots/dashboard_video.gif)
 ## Project overview
 
 This project looks at how well HIV and malaria medicines and test kits were delivered between 2006 and 2015. I cleaned the data, analysed it and built an interactive dashboard in Microsoft Excel.
