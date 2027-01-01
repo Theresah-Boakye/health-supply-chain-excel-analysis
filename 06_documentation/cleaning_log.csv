@@ -1,0 +1,19 @@
+﻿Step,Column,Problem found,Rows affected,What I did,Why I did it,Rows before,Rows after
+
+1,All columns,Excel could guess types and misread dates,10324,Loaded everything as text,Keeps the original values safe until I choose each type,10324,10324
+
+2,Scheduled / Delivered / Recorded dates,Dates stored as text,10324,Changed to dates using the United States locale,Needed to calculate late days correctly,10324,10324 
+
+3,PQ First Sent to Client Date,Words mixed with dates,2681,Changed the words to blank,The real dates are unknown,10324,10324 
+
+4,PO Sent to Vendor Date,Words mixed with dates,5732,Saved the reason in PO Date Status then changed the words to blank,A blank cell cannot show why the date is missing so I kept the reason in a separate column,10324,10324 
+
+5,Freight Cost (USD),Words instead of a cost,4126,Saved the reason in Freight Status then changed the words to blank,Using zero would make the average freight cost look lower than it really is,10324,10324 
+
+6,Weight (Kilograms),Words instead of a weight,3952,Saved the reason in Weight Status then changed the words to blank,Zero would make the average weight too low,10324,10324 
+
+7,Line Item Insurance (USD),Empty cells,287,Left them blank,The cost is unknown and is not zero,10324,10324 
+
+8,Shipment Mode,N/A used for missing values,360,Replaced N/A with Not recorded,These rows still have useful delivery dates and values so deleting them would change the results,10324,10324 
+
+9,All columns except ID,Four pairs of matching rows with different IDs,8,Kept them and recorded them here,No proof that they are errors and the effect on total value is about 0.003%,10324,10324

@@ -1,0 +1,34 @@
+﻿Column,Meaning,Type,Note about the raw data
+ID,Unique number for each shipment line,Number,
+Project Code,Project the shipment belongs to,Text,
+PQ #,Price quote number,Text,
+PO / SO #,Purchase order (PO) or sales order (SO) number,Text,
+ASN/DN #,Shipment notice (ASN) or delivery note (DN) number. Several lines can share one,Text,
+Country,Destination country,Text,
+Managed By,Office that managed the shipment,Text,
+Fulfill Via,Direct Drop = supplier ships to the country. From RDC = shipped from a regional distribution centre (warehouse),Text,
+Vendor INCO Term,Trade term that says who pays for and carries the risk of transport,Text,
+Shipment Mode,"Air, Air Charter, Ocean or Truck",Text,360 lines have no mode recorded
+PQ First Sent to Client Date,Date the price quote was first sent,Date,"2,681 lines hold text instead of a date"
+PO Sent to Vendor Date,Date the order was sent to the supplier,Date,"5,732 lines hold text instead of a date (5,404 are warehouse lines)"
+Scheduled Delivery Date,Promised delivery date,Date,
+Delivered to Client Date,Actual delivery date,Date,
+Delivery Recorded Date,Date the delivery was entered in the system,Date,
+Product Group,"ARV = HIV medicine, HRDT = HIV test, MRDT = malaria test, ANTM and ACT = malaria medicine",Text,
+Sub Classification,Finer product type,Text,
+Vendor,Supplier,Text,
+Item Description,Product name and pack,Text,
+Molecule/Test Type,Active ingredient or test type,Text,
+Brand,"Brand, or Generic",Text,
+Dosage,Strength,Text,
+Dosage Form,"Tablet, capsule, test kit and so on",Text,
+Unit of Measure (Per Pack),Units in one pack,Number,
+Line Item Quantity,Packs shipped,Number,
+Line Item Value,Value of the line in US dollars,Number,
+Pack Price,Price per pack (USD),Number,
+Unit Price,Price per single unit (USD),Number,
+Manufacturing Site,Factory,Text,
+First Line Designation,Whether the product is a first-line treatment,Text,
+Weight (Kilograms),Shipment weight,Number,"3,952 lines hold text instead of a number"
+Freight Cost (USD),Transport cost,Number,"4,126 lines hold text instead of a number"
+Line Item Insurance (USD),Insurance cost for the line,Number,287 lines are blank
